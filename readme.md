@@ -1,187 +1,124 @@
-<h1 align="center">Hey, I'm Kaushtubh Tiwari 👋</h1>
+# Kaushtubh Tiwari
 
-<p align="center">
-  <strong>Software Engineer • Backend & Distributed Systems • Full-Stack Development • AI Engineering</strong>
-</p>
+**ECE Undergraduate at IIIT Ranchi | Backend Engineering | Distributed Systems | Full-Stack Development**
 
-<p align="center">
-  <a href="https://github.com/kaushtubhtiwarigit">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/kaushtubhtiwari">LinkedIn</a> ·
-  <a href="mailto:kaushtubhtiwari108@gmail.com">Email</a>
-</p>
+[GitHub](https://github.com/kaushtubhtiwarigit) · [LinkedIn](https://www.linkedin.com/in/kaushtubhtiwari) · [Email](mailto:kaushtubhtiwar108@gmail.com)
 
 ---
 
-## 🚀 About Me
+## About
 
-I'm a **B.Tech student in Electronics and Communication Engineering at IIIT Ranchi**, focused on **software engineering, backend development, distributed systems, and AI-powered applications**.
+I'm an Electronics and Communication Engineering undergraduate at **IIIT Ranchi**, interested in building reliable backend systems, distributed applications, and AI-powered products.
 
-I enjoy building systems end-to-end, understanding how they work internally, and designing reliable solutions around real-world engineering problems.
+I enjoy working close to the engineering fundamentals — from designing APIs and database architectures to implementing concurrent systems, asynchronous processing, and fault-tolerant services.
 
-My experience includes:
+My primary interests include:
 
-* ⚡ Backend services and scalable application architectures
-* 🧩 Full-stack applications using React, Next.js, Node.js and Express
-* 🔄 Asynchronous job processing, queues and worker-based systems
-* 🔐 Authentication, RBAC and multi-tenant application design
-* 🤖 Generative AI, RAG systems and AI-powered workflows
-* ☁️ Cloud deployment, CI/CD and production engineering
-* 📊 Observability and performance-oriented system design
-* 🧠 Spiking Neural Networks and event-driven neuromorphic computing
+- Backend engineering and distributed systems
+- Database internals, concurrency, and system design
+- Asynchronous processing and reliable job execution
+- Full-stack application development
+- AI-powered applications and retrieval systems
 
----
-
-## 💼 Experience
+## Experience
 
 ### Software Engineering Intern — Cynox Security
 
-**May 2026 – Aug 2026 · Remote**
+**May 2026 – August 2026 | Remote**
 
-Worked across production web platforms, backend systems, AI-assisted security automation, and secure multi-tenant applications.
+Worked on backend services, production web applications, secure multi-tenant platforms, and AI-assisted security automation.
 
-* 🚀 Engineered the company's corporate web platform using **Next.js 15 and Tailwind CSS**, along with automated **CI/CD release pipelines**.
-
-* ⚙️ Architected a full-stack **task assignment and workflow platform** using **Next.js, Node.js and PostgreSQL**, integrating **Redis and BullMQ** for asynchronous background processing.
-
-* 🤖 Developed an intelligent **security reporting pipeline** using **Python, Flask, docxtpl and Google Gemini API** to automate the generation of security audit reports.
-
-* 🔐 Engineered a secure **multi-tenant MERN learning platform** featuring **RBAC, TOTP-based 2FA and Socket.IO real-time sessions**.
-
----
+- Built a real-time task management platform using **Next.js 15, Express 5, PostgreSQL, Prisma, and Socket.IO**, integrating Redis and BullMQ for asynchronous job processing and Jitsi for video collaboration.
+- Implemented authentication and access control using **TOTP 2FA, JWT, NextAuth, and Zod**, supporting 1,200+ daily active users and tenant-level isolation across 10,000+ stored assets.
+- Developed a Python-based security audit reporting pipeline using **Flask, docxtpl, and Google Gemini API**, generating reports exceeding 50 pages in under 15 seconds.
+- Delivered a Next.js corporate platform with a **98 Lighthouse score** and CI/CD workflows that reduced manual release overhead by 70%.
 
 ### Research Intern — Indian Institute of Technology Bombay
 
-**Jun 2026 – Aug 2026 · Mumbai, India**
+**June 2026 – August 2026 | Mumbai, India**
 
-Worked on **Spiking Neural Networks and event-driven architectures** for neuromorphic learning systems.
+Worked on Spiking Neural Networks and event-driven architectures for neuromorphic learning systems.
 
-* 🧠 Evaluated and optimized **Leaky Integrate-and-Fire (LIF) Spiking Neural Networks** for low-latency neuromorphic visual classification.
-
-* ⚡ Designed experimental benchmarking workflows across **MNIST, N-MNIST and DVS-Gesture** datasets to study event-driven learning architectures.
-
----
-
-## 🧠 Featured Projects
-
-### ⚙️ Distributed Workflow Orchestrator & Task Scheduler
-
-**C++ · gRPC · PostgreSQL · Redis Streams · Docker**
-
-A distributed workflow orchestration system designed for **parallel DAG execution, task scheduling, fault handling, and system observability**.
-
-* 🏗️ Designed a distributed orchestration engine for **parallel DAG workflows**.
-
-* 🔄 Implemented **lease-based task execution** to coordinate task ownership across workers.
-
-* 💓 Added **UDP heartbeat-based worker failure detection** for reliable distributed execution.
-
-* 📡 Integrated **OpenTelemetry and Prometheus** for system monitoring and observability.
-
-[View Repository →](https://github.com/kaushtubhtiwarigit/Distributed-task-management-system)
+- Evaluated Leaky Integrate-and-Fire (LIF) Spiking Neural Networks for event-driven visual classification.
+- Designed benchmarking experiments using MNIST, N-MNIST, and DVS-Gesture datasets to study event-driven learning architectures.
 
 ---
 
-### 🛍️ BagStore — AI-Powered E-Commerce Platform
+## Selected Projects
 
-**React.js · Node.js · Express.js · MongoDB · Pinecone · LangChain**
+### Distributed Workflow Orchestrator & Task Scheduler
 
-A full-stack e-commerce platform combining conventional shopping workflows with **AI-powered semantic retrieval**.
+**C++ · gRPC · PostgreSQL · Redis · Docker · OpenTelemetry**
 
-* 🛒 Built product catalog, cart management, authentication and administrative workflows.
+[Repository](https://github.com/kaushtubhtiwarigit/workflow-orchestrator)
 
-* 🤖 Architected a **Retrieval-Augmented Generation (RAG) assistant** using **LangChain and Pinecone** for semantic product search.
+A distributed workflow execution engine designed to coordinate parallel task execution across multiple workers.
 
-* 🔐 Implemented **JWT-based authentication** and role-based administrative access.
+- Designed a DAG-based orchestration engine supporting dependency resolution and parallel task scheduling.
+- Implemented lease-based task ownership and UDP heartbeat monitoring for worker failure detection and task recovery.
+- Integrated OpenTelemetry, Prometheus, and Grafana for distributed tracing, metrics, and system observability.
 
-* 🗄️ Optimized **MongoDB aggregation pipelines** for application data processing.
+### PebbleKV — In-Memory Key-Value Database
 
-[View Repository →](https://github.com/kaushtubhtiwarigit/E-commerce-bag-store)
+**C++ · TCP/IP Sockets · Multithreading · CMake · GoogleTest**
 
----
+[Repository](https://github.com/kaushtubhtiwarigit/PebbleKV)
 
-## 🛠️ Technical Stack
+A lightweight key-value database built from scratch to explore database internals, networking, concurrency, and persistence.
 
-### Languages
+- Implemented a thread-safe key-value engine supporting SET, GET, DELETE, EXPIRE, and TTL operations through a Redis-style TCP command interface.
+- Implemented mutex-based concurrent access and Write-Ahead Logging (WAL) with startup log replay for crash recovery.
+- Added bounded-memory LRU eviction and active/passive TTL expiration mechanisms, with automated unit and multi-client integration tests.
 
-`C++` `JavaScript` `TypeScript` `Python` `C#` `SQL` `HTML5` `CSS3`
+### Relay — Reliable Webhook Delivery Platform
 
-### Frameworks & Libraries
+**Go · PostgreSQL · Redis · Docker · HMAC-SHA256**
 
-`React.js` `Next.js` `Node.js` `Express.js` `Flask` `Tailwind CSS` `Socket.IO` `Mongoose`
+[Repository](https://github.com/kaushtubhtiwarigit/Relay)
 
-### Backend & Distributed Systems
+An asynchronous webhook delivery service designed to handle transient failures, duplicate submissions, and unreliable external endpoints.
 
-`gRPC` `Redis` `Redis Streams` `BullMQ` `REST APIs`
+- Built a Go-based delivery engine with PostgreSQL persistence and Redis-backed worker queues for asynchronous processing.
+- Implemented distributed job locking, 24-hour idempotency enforcement, exponential backoff retries, and dead-letter queues.
+- Added circuit breakers, HMAC-SHA256 payload signing, graceful worker shutdown, structured logging, and P95/P99 latency metrics.
 
-### Databases
+### BagStore — AI-Powered E-Commerce Platform
 
-`PostgreSQL` `MongoDB`
+**React · Node.js · Express · MongoDB · LangChain · Pinecone**
 
-### Cloud, AI & Infrastructure
+[Repository](https://github.com/kaushtubhtiwarigit/E-commerce-bag-store)
 
-`AWS (EC2, S3)` `Azure` `GCP` `Docker` `CI/CD`
+A full-stack e-commerce application integrating semantic product search and conversational shopping assistance.
 
-### AI / Retrieval
-
-`OpenAI API` `Google Gemini API` `LangChain` `Pinecone` `RAG`
-
-### Observability & Tools
-
-`OpenTelemetry` `Prometheus` `Grafana` `Git` `GitHub` `Linux` `Postman`
-
----
-
-## 🧩 Core Competencies
-
-**Data Structures & Algorithms** · **Object-Oriented Programming** · **Database Management Systems** · **Operating Systems** · **Computer Networks** · **System Design**
+- Developed product catalog, cart management, authentication, order management, and administrative inventory workflows.
+- Built a Retrieval-Augmented Generation (RAG) assistant using LangChain and Pinecone for semantic product retrieval.
+- Implemented JWT-based authentication, role-based access control, and MongoDB aggregation pipelines.
 
 ---
 
-## 🏆 Competitive Programming
+## Technical Skills
 
-* 🟨 **LeetCode — Knight**
+| Category | Technologies |
+|---|---|
+| Languages | C++, Go, Python, TypeScript, JavaScript, SQL |
+| Backend & APIs | Node.js, Express.js, Flask, REST APIs, gRPC, Prisma, BullMQ, Socket.IO |
+| Frontend | React.js, Next.js, Tailwind CSS |
+| Databases & Infrastructure | PostgreSQL, Redis, MongoDB, AWS EC2, AWS S3, Docker, Linux, CMake, CI/CD |
+| AI & Retrieval | Google Gemini API, LangChain, Pinecone, RAG |
 
-  * Peak Rating: **2000**
+## Competitive Programming
 
-* 🔵 **Codeforces — Specialist**
+- **LeetCode:** Knight — Peak Rating 2000
+- **Codeforces:** Specialist — Maximum Rating 1487
+- **CodeChef:** 3-Star — Peak Rating 1666
+- **CodeChef Starters 211:** Global Rank 790
 
-  * Peak Rating: **1400+**
+## Leadership
 
-* ⭐ **CodeChef — 3 Star**
+**Student Coordinator — Training & Placement Cell, IIIT Ranchi**
 
-  * Peak Rating: **1600+**
-
-* 🥇 **CodeChef Starters 211**
-
-  * Global Rank: **790 / 5,000+**
-
-* 🥈 **Inter-College Coding Contest**
-
-  * **2nd Place** among participating institutional teams
-
----
-
-## 🎯 Areas of Interest
-
-* Distributed Systems
-* Backend Engineering
-* Asynchronous Processing
-* System Design
-* Database Architecture
-* Cloud Infrastructure
-* Generative AI
-* Retrieval-Augmented Generation
-* Data Structures & Algorithms
-* Neuromorphic Computing
+Supporting campus recruitment activities, corporate outreach, and placement coordination.
 
 ---
 
-## 📌 Engineering Philosophy
-
-> **Don't just make it work. Understand why it works, design how it scales, and keep improving it.**
-
----
-
-<p align="center">
-  <strong>Build systems. Solve problems. Keep learning.</strong>
-</p>
+**Contact:** [LinkedIn](https://www.linkedin.com/in/kaushtubhtiwari) · [Email](mailto:kaushtubhtiwar108@gmail.com)
